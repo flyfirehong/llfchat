@@ -1,0 +1,8 @@
+E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/CMakeFiles/llfchat.dir
+E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/CMakeFiles/edit_cache.dir
+E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/CMakeFiles/rebuild_cache.dir
+E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/CMakeFiles/list_install_components.dir
+E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/CMakeFiles/install.dir
+E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/CMakeFiles/install/local.dir
+E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/CMakeFiles/llfchat_autogen_timestamp_deps.dir
+E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/CMakeFiles/llfchat_autogen.dir

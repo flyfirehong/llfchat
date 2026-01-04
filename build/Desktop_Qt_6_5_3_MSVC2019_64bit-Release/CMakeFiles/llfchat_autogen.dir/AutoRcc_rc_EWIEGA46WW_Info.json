@@ -1,0 +1,26 @@
+{
+	"BUILD_DIR" : "E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Release/llfchat_autogen",
+	"CMAKE_BINARY_DIR" : "E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Release",
+	"CMAKE_CURRENT_BINARY_DIR" : "E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Release",
+	"CMAKE_CURRENT_SOURCE_DIR" : "E:/qtprojects/llfchat",
+	"CMAKE_SOURCE_DIR" : "E:/qtprojects/llfchat",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Release/llfchat_autogen/include",
+	"INPUTS" : 
+	[
+		"E:/qtprojects/llfchat/resources/login.jpg",
+		"E:/qtprojects/llfchat/styles/stylesheet.qss"
+	],
+	"LOCK_FILE" : "E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Release/CMakeFiles/llfchat_autogen.dir/AutoRcc_rc_EWIEGA46WW_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "rc" ],
+	"OUTPUT_CHECKSUM" : "EWIEGA46WW",
+	"OUTPUT_NAME" : "qrc_rc.cpp",
+	"RCC_EXECUTABLE" : "E:/appsforcode/qt/6.5.3/msvc2019_64/./bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Release/CMakeFiles/llfchat_autogen.dir/AutoRcc_rc_EWIEGA46WW_Used.txt",
+	"SOURCE" : "E:/qtprojects/llfchat/rc.qrc",
+	"USE_BETTER_GRAPH" : false,
+	"VERBOSITY" : 0
+}

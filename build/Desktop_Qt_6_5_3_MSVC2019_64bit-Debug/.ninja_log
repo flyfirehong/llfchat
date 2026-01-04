@@ -1,0 +1,24 @@
+# ninja log v5
+20	122	7891980683907171	llfchat_autogen/timestamp	9b30834e9632f9b8
+250	2147	7891976962780444	CMakeFiles/llfchat.dir/main.cpp.obj	37d09f412b1b5a8a
+20	122	7891980683907171	llfchat_autogen/mocs_compilation.cpp	9b30834e9632f9b8
+17	46	0	CMakeFiles/clean.additional	d3f1476fd5d1bd0
+248	2153	7891976962850964	CMakeFiles/llfchat.dir/llfchat_autogen/mocs_compilation.cpp.obj	1e0ac85e4c151681
+20	122	7891980683907171	E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/llfchat_autogen/timestamp	9b30834e9632f9b8
+20	122	7891980683907171	E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/llfchat_autogen/mocs_compilation.cpp	9b30834e9632f9b8
+124	1895	7891980707587403	CMakeFiles/llfchat.dir/widget.cpp.obj	f3489159010b39d8
+2153	2396	7891976964678889	llfchat.exe	d0e3e6d9cd38b595
+16	419	7891981491705679	build.ninja	bd70e30429740616
+46	53	0	clean	4602bae80305c2f
+1895	2089	7891980709005732	E:/qtprojects/llfchat/bin/llfchat.exe	80018882365eab88
+15	415	7891981491705679	build.ninja	bd70e30429740616
+16	39	0	CMakeFiles/clean.additional	d3f1476fd5d1bd0
+39	45	0	clean	4602bae80305c2f
+13	244	7891981509268652	llfchat_autogen/timestamp	9b30834e9632f9b8
+13	244	7891981509268652	llfchat_autogen/mocs_compilation.cpp	9b30834e9632f9b8
+13	244	7891981509268652	E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/llfchat_autogen/timestamp	9b30834e9632f9b8
+13	244	7891981509268652	E:/qtprojects/llfchat/build/Desktop_Qt_6_5_3_MSVC2019_64bit-Debug/llfchat_autogen/mocs_compilation.cpp	9b30834e9632f9b8
+247	2228	7891981529598159	CMakeFiles/llfchat.dir/main.cpp.obj	37d09f412b1b5a8a
+245	2231	7891981529620387	CMakeFiles/llfchat.dir/llfchat_autogen/mocs_compilation.cpp.obj	1e0ac85e4c151681
+250	2233	7891981529630454	CMakeFiles/llfchat.dir/widget.cpp.obj	f3489159010b39d8
+2233	2473	7891981531327770	E:/qtprojects/llfchat/bin/llfchat.exe	80018882365eab88
