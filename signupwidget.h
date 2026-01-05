@@ -15,7 +15,11 @@ public:
     explicit SignupWidget(QWidget *parent = nullptr);
     ~SignupWidget();
 
+private slots:
+    void on_verify_button_clicked();
+
 private:
+    void showTip(QString str,bool isOK);
     Ui::SignupWidget *ui;
 };
 

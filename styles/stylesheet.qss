@@ -5,3 +5,11 @@
 #user_label, #password_label {
     color: black;
 }
+
+#error_tip[state='normal']{
+    color:green;
+}
+
+#error_tip[state='error']{
+    color:red;
+}
