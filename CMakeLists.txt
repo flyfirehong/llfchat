@@ -10,7 +10,7 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Widgets)
-find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets)
+find_package(Qt${QT_VERSION_MAJOR} REQUIRED COMPONENTS Widgets Network)
 
 set(PROJECT_SOURCES
         main.cpp
@@ -31,6 +31,8 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         signupwidget.h signupwidget.cpp signupwidget.ui
         global.h
         global.cpp
+        singleton.h
+        httpmanager.h httpmanager.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET llfchat APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
@@ -50,7 +52,10 @@ else()
     endif()
 endif()
 
-target_link_libraries(llfchat PRIVATE Qt${QT_VERSION_MAJOR}::Widgets)
+target_link_libraries(llfchat PRIVATE
+    Qt${QT_VERSION_MAJOR}::Widgets
+    Qt${QT_VERSION_MAJOR}::Network
+)
 
 # output files into bin directory
 set_target_properties(llfchat PROPERTIES
